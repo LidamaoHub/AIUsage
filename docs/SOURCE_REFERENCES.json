@@ -1,0 +1,108 @@
+{
+  "purpose": "Read owning source for quota protocols, subprocess cleanup, install/login onboarding, error states and privacy boundaries. These are source references, not vendored runtime dependencies. Verify licenses before copying source/assets.",
+  "repositories": [
+    {
+      "name": "CodexBar",
+      "remote": "https://github.com/steipete/CodexBar.git",
+      "commit": "a26ca57b518667a659d69524c473af2735069612",
+      "dirty": false
+    },
+    {
+      "name": "Codenotch",
+      "remote": "https://github.com/vinzdg/codenotch.git",
+      "commit": "8d27091de4e9f0ccfd38066f28f2cabe65fdadc6",
+      "dirty": false
+    },
+    {
+      "name": "Quotio",
+      "remote": "https://github.com/nguyenphutrong/quotio.git",
+      "commit": "3b797f023744ea6bd77127be34c22e7ab00b36b6",
+      "dirty": false
+    },
+    {
+      "name": "OpenUsage",
+      "remote": "https://github.com/robinebers/openusage.git",
+      "commit": "53f70b396698656cb5e1e3f59c40d1b86d6b5296",
+      "dirty": false
+    },
+    {
+      "name": "Syrtis",
+      "remote": "https://github.com/Nanako0129/syrtis.git",
+      "commit": "995615549c5b9c9eedf93fb9d54a90f8062db90c",
+      "dirty": false
+    },
+    {
+      "name": "cc-bar",
+      "remote": "https://github.com/nanvon/cc-bar.git",
+      "commit": "eaa0a6423f3037abf43e18c13615781c9ea98b54",
+      "dirty": false
+    },
+    {
+      "name": "token-monitor",
+      "commit": "f093af896a7ad510c3d6cee7b35768963f96d863",
+      "remote": "https://github.com/Javis603/token-monitor.git"
+    },
+    {
+      "name": "cc-bar",
+      "commit": "73344bd2bda173cff076a4df626f60ae593742b3",
+      "remote": "https://github.com/nanvon/cc-bar.git"
+    },
+    {
+      "name": "desktop-live-quota-mcp",
+      "commit": "27bb73be5edf4b26731fff91a5f41f78c242788e",
+      "remote": "https://github.com/Mefamex/antigravity-desktop-live-quota-mcp.git"
+    },
+    {
+      "name": "OpenTokenUsage",
+      "commit": "2bc499eadd184387850c383b78f85e40b4f3d427",
+      "remote": "https://github.com/PowerUserZ/OpenTokenUsage.git"
+    }
+  ],
+  "official_docs": [
+    "https://learn.chatgpt.com/docs/app-server",
+    "https://developers.openai.com/codex/cli",
+    "https://antigravity.google/docs/cli/tutorial",
+    "https://antigravity.google/docs/cli/commands/usage",
+    "https://antigravity.google/docs/cli/headless",
+    "https://antigravity.google/docs/install/"
+  ],
+  "priority_sources": [
+    {
+      "repository": "cc-bar",
+      "commit": "73344bd2bda173cff076a4df626f60ae593742b3",
+      "path": "Core/Quota/AntigravityQuotaClient.swift",
+      "use": "Official agy structured usage, timeout/output limit/backoff; do not copy direct Keychain preflight."
+    },
+    {
+      "repository": "CodexBar",
+      "commit": "a26ca57b518667a659d69524c473af2735069612",
+      "path": "Sources/CodexBarCore/UsageFetcher.swift",
+      "use": "Official app-server RPC; see account/rateLimits/read."
+    },
+    {
+      "repository": "Quotio",
+      "commit": "3b797f023744ea6bd77127be34c22e7ab00b36b6",
+      "path": "apps/cli/src/providers/codex.rs",
+      "use": "initialize handshake, notification handling, account identity checks, child cleanup."
+    },
+    {
+      "repository": "Syrtis",
+      "commit": "995615549c5b9c9eedf93fb9d54a90f8062db90c",
+      "path": "crates/tb_core_ffi/src/agent_antigravity.rs",
+      "use": "parse_agy_usage structured groups and quota windows; do not copy OAuth or daemon routes."
+    },
+    {
+      "repository": "Codenotch",
+      "commit": "8d27091de4e9f0ccfd38066f28f2cabe65fdadc6",
+      "use": "Visual quality and compact provider presentation only; independently implement on macOS14.5."
+    }
+  ],
+  "public_reset_sources": {
+    "antigravity": "https://geminireset.com/feed.xml",
+    "codex": "https://codexreset.dev/api/history?lang=zh",
+    "codex_api_documentation": "https://codexreset.dev/api/",
+    "note": "Public announcement metadata only; no account/quota/history sent. Records are not evidence of personal quota arrival.",
+    "codex_scheduled": "https://codex-resets.com/api/v1/status",
+    "codex_scheduled_docs": "https://codex-resets.com/api/docs"
+  }
+}

@@ -1,0 +1,25 @@
+AIUsage / 额度观察 — 参考与第三方说明
+
+App、进程桥接和界面为独立实现。未引入任何第三方包、图像、字体或品牌图标；使用系统 SwiftUI、AppKit 与 SF Symbols。未复制参考产品的源码或美术资源。下列 MIT 开源项目仅用于核对协议、生命周期、异常与布局原则：
+
+cc-bar / nanvon — 73344bd2bda173cff076a4df626f60ae593742b3
+https://github.com/nanvon/cc-bar
+参考 Core/Quota/AntigravityQuotaClient.swift 的官方 agy 路径、输出限额、完整 JSON 后退出及失败处理。未采用其凭据预检。
+
+Quotio / Trong Nguyen — 3b797f023744ea6bd77127be34c22e7ab00b36b6
+https://github.com/nguyenphutrong/quotio
+参考 apps/cli/src/providers/codex.rs 的握手顺序与顺序读取。未采用其直接凭据、补充查询或远端接口。
+
+CodexBar / Peter Steinberger — a26ca57b518667a659d69524c473af2735069612
+https://github.com/steipete/CodexBar
+参考 Sources/CodexBarCore/UsageFetcher.swift 的官方 account/rateLimits/read 协议和销毁流程。
+
+Syrtis / Nanako — 995615549c5b9c9eedf93fb9d54a90f8062db90c
+https://github.com/Nanako0129/syrtis
+参考 crates/tb_core_ffi/src/agent_antigravity.rs 的 usage 分组与 remaining_fraction 数值范围。
+
+Codenotch / Vinz — 8d27091de4e9f0ccfd38066f28f2cabe65fdadc6
+https://github.com/vinzdg/codenotch
+参考紧凑原生界面的层级和减少动态效果处理；不复用其外观资源或专属刘海实现。
+
+官方安装脚本由用户明确点击后才下载运行；脚本不是 App 内置第三方代码。其安装与凭据管理遵循官方条款。参考索引见 docs/SOURCE_REFERENCES.json。

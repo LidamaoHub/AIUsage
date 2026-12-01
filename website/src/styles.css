@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #101113;
+  --color-foreground: #efefed;
+  --color-primary: #eeece6;
+  --color-primary-foreground: #171719;
+  --color-muted-foreground: #a4a4ab;
+  --color-accent: #242528;
+  --color-accent-foreground: #f3f3ef;
+  --color-input: #35363b;
+  --color-ring: #69cde0;
+  --color-border: #2b2c31;
+}
+
+:root {font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; color: #efefed; background: #0b0c0e; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; color-scheme: dark;}
+* {box-sizing: border-box;}
+body {margin: 0; min-width: 320px;}
+button, a {-webkit-tap-highlight-color: transparent;}
+button {cursor: pointer; font: inherit;}
+a {text-decoration: none; color: inherit;}
+button:focus-visible, a:focus-visible {outline: 2px solid #69cde0; outline-offset: 5px;}
+button:disabled {cursor: default;}
+img {display: block; max-width: 100%;}
+html {scroll-behavior: smooth; scroll-padding-top: 36px;}
+.container {width: min(1200px, calc(100% - 80px)); margin-inline: auto;}
+.site-header {height: 100px; display: flex; align-items: center; gap: 40px;}
+.brand {display: inline-flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 650; letter-spacing: -.5px; white-space: nowrap;}
+.brand-mark {width: 28px; height: 28px; stroke-width: 2.8; color: #64cadd;}
+.brand-mark path:nth-of-type(2) {stroke: #b290dc;}
+.brand-mark path:nth-of-type(3) {stroke: #f17b97;}
+.navigation {display: flex; align-items: center; justify-content: flex-end; flex: 1; gap: 36px; color: #a5a5ad; font-size: 14px;}
+.navigation a, .navigation button, .site-footer nav button {transition: color .18s;}
+.navigation a:hover, .navigation button:hover, .site-footer nav button:hover {color: #fafaf8;}
+.header-actions {display: flex; align-items: center; gap: 8px;}
+.download-button {height: 47px; padding: 0 22px !important; border: 1px solid #eeece6; border-radius: 8px; background: #eeece6; color: #18191b; font-size: 14px; font-weight: 600; box-shadow: 0 1px 2px #0003;}
+.download-button:hover {background: #fffdf7; border-color: #fffdf7; transform: translateY(-1px);}
+.download-button.compact {height: 38px; padding-inline: 15px !important; font-size: 12px;}
+.download-button svg {width: 17px; height: 17px;}
+.menu-toggle {display: none;}
+.hero {display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 36px; padding-top: 68px; padding-bottom: 98px;}
+.eyebrow {color: #9a9aa2; font-size: 12px; line-height: 1.5; letter-spacing: 1.4px; margin: 0 0 20px;}
+h1 {font-size: clamp(36px, 4.2vw, 55px); line-height: 1.25; letter-spacing: -2px; font-weight: 650; margin: 0;}
+.hero-description {font-size: 16px; line-height: 1.9; color: #a8a8ae; margin: 25px 0 29px;}
+.hero-actions {display: flex; align-items: center; flex-wrap: wrap; gap: 12px;}
+.help-button {color: #c2c2c7; height: 47px; padding-inline: 12px; font-size: 13px;}
+.help-button svg {width: 15px;}
+.release-meta {font-size: 11px; color: #92929b; display: flex; gap: 9px; margin: 18px 0 5px;}
+.preview-note {font-size: 11px; color: #92929b;}
+.text-link {display: inline-flex; align-items: center; gap: 8px; text-underline-offset: 4px;}
+.text-link:hover {color: #f2f2ee; text-decoration: underline;}
+.text-link svg {width: 14px; height: 14px;}
+.hero-preview {margin: 0; position: relative; min-width: 0;}
+.hero-preview img {width: 100%; height: auto; border-radius: 14px; border: 1px solid #2a2b2f; box-shadow: 0 22px 55px #0006;}
+.hero-preview figcaption {color: #777982; text-align: right; font-size: 10px; margin-top: 10px;}
+.features {padding: 60px 0 78px; scroll-margin-top: 30px; border-top: 1px solid #232429;}
+.section-heading {margin-bottom: 50px; text-align: center;}
+.section-heading .eyebrow {margin-bottom: 12px;}
+h2 {font-size: 29px; line-height: 1.5; font-weight: 600; letter-spacing: -1px; margin: 0;}
+.feature-grid {display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;}
+.feature-card {padding: 0 32px 10px; min-width: 0;}
+.feature-card + .feature-card {border-left: 1px solid #2b2c30;}
+.feature-art {height: 96px; margin: 0 -8px 18px; display: flex; align-items: center; overflow: hidden; border-radius: 6px;}
+.feature-art img {width: 100%; height: auto;}
+.feature-card h3 {font-size: 19px; font-weight: 600; line-height: 1.5; margin: 0 0 12px; letter-spacing: -.3px;}
+.feature-card p {font-size: 14px; line-height: 1.8; color: #a0a0a8; margin: 0;}
+.privacy-section {padding-bottom: 72px; scroll-margin-top: 36px;}
+.privacy-card {border: 1px solid #34353a; border-radius: 16px; padding: 38px 42px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 32px 42px; background: #0e0f11;}
+.privacy-card > h2 {grid-column: 1 / -1; font-size: 30px;}
+.privacy-copy .eyebrow {margin-bottom: 17px;}
+.privacy-copy h2 {font-size: 32px; line-height: 1.4;}
+.privacy-copy > p:not(.eyebrow) {font-size: 13px; color: #a0a0a9; line-height: 1.9; margin: 18px 0 21px;}
+.privacy-link {font-size: 12px; color: #d3d3d6;}
+.connection-flow {display: flex; align-items: center; justify-content: center; gap: 16px; margin: 0; border-left: 1px solid #303138; padding-left: 30px; min-height: 210px;}
+.connection-flow > div {display: flex; align-items: center; gap: 10px; color: #c3c3ca; font-size: 13px;}
+.connection-flow > div > svg {width: 24px; height: 24px;}
+.connection-arrow {width: 22px; color: #575962;}
+.privacy-details ul {list-style: none; padding: 0; margin: 0; display: grid; gap: 23px;}
+.privacy-details li {display: flex; align-items: flex-start; gap: 18px; color: #c0c0c7;}
+.privacy-details li > svg {width: 26px; height: 26px; color: #d3d3d9; flex-shrink: 0; margin-top: 3px; stroke-width: 1.5;}
+.privacy-details li h3 {font-size: 15px; font-weight: 600; color: #eee; margin: 0 0 4px;}
+.privacy-details li p {font-size: 12px; color: #a2a2ab; line-height: 1.7; margin: 0;}
+.privacy-link {margin: 23px 0 0 44px;}
+.connection-flow .cli-sources {display: grid; gap: 15px; font-size: 11px;}
+.cli-sources > div {display: flex; align-items: center; gap: 9px; border: 1px solid #42434a; padding: 13px 12px; border-radius: 8px; background: #151618; white-space: nowrap;}
+.cli-sources > div > svg {width: 16px; height: 16px;}
+.cli-sources > div > svg:last-child {width: 11px; color: #8db59c; margin-left: 4px;}
+.connection-flow .connection-destination {padding: 15px 12px; border: 1px solid #42434a; border-radius: 9px; background: #151618; white-space: nowrap; font-size: 12px;}
+.connection-arrow {flex-shrink: 0;}
+.download-section {text-align: center; padding: 35px 0 74px;}
+.download-section .eyebrow {margin-bottom: 13px;}
+.download-section h2 {font-size: 30px;}
+.download-section > .download-button {margin-top: 30px; min-width: 240px;}
+.download-section > p:not(.eyebrow) {color: #94959f; font-size: 13px; margin: 15px 0 27px;}
+.download-details {margin-top: 18px; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 18px; color: #92939c; font-size: 11px;}
+.site-footer {display: flex; align-items: center; gap: 22px; padding: 27px 0 34px; border-top: 1px solid #232429;}
+.footer-brand {font-size: 13px; gap: 8px; font-weight: 550;}
+.footer-brand svg {width: 20px; height: 20px;}
+.site-footer > p {margin: 0; color: #888993; font-size: 11px;}
+.site-footer nav {display: flex; gap: 22px; margin-left: auto; color: #93949d; font-size: 11px;}
+.skip-link {position: fixed; top: -80px; left: 20px; background: #eeece6; color: #151515; z-index: 100; padding: 12px; border-radius: 6px;}
+.skip-link:focus {top: 15px;}
+.information-dialog {max-width: 580px; max-height: 88dvh; overflow-y: auto; border-radius: 16px; padding: 30px; background: #121315; border-color: #35363d;}
+.information-dialog [data-slot="dialog-title"] {font-size: 22px; line-height: 1.4; margin-right: 15px;}
+.information-dialog [data-slot="dialog-description"] {line-height: 1.8; margin-top: 5px; font-size: 12px;}
+.dialog-body {color: #b9b9c0; font-size: 13px; line-height: 1.85;}
+.dialog-body p {margin: 4px 0 18px;}
+.dialog-body h3, .dialog-body strong {color: #e5e5e7; font-size: 13px; font-weight: 600;}
+.dialog-body h3 {margin: 15px 0 5px;}
+.steps {margin: 2px 0 20px; padding-left: 23px;}
+.steps li {padding-left: 6px; margin-bottom: 18px;}
+.steps li::marker {color: #69cde0; font-variant-numeric: tabular-nums;}
+.steps p {margin-bottom: 0;}
+.install-note {padding: 16px; background: #1a1b1e; border: 1px solid #303137; border-radius: 8px; margin-bottom: 24px; font-size: 12px;}
+.install-note p {margin-bottom: 8px;}
+.install-note a {display: inline-flex; align-items: center; gap: 5px; text-decoration: underline; text-underline-offset: 4px; color: #d6d6dd;}
+.install-note svg {width: 12px;}
+.release-list {list-style: disc; padding-left: 19px; margin: 0 0 20px;}
+.release-list li {padding-left: 4px; margin-bottom: 10px;}
+.dialog-body > .download-button {display: flex; width: fit-content; margin-top: 22px;}
+.muted {color: #92939d; font-size: 12px;}
+.site-header {border-bottom: 1px solid #232429;}
+@media (min-width: 1450px) {.hero {gap: 65px; padding-top: 88px; padding-bottom: 115px;}}
+@media (max-width: 1020px) {.container {width: calc(100% - 56px);} .site-header {gap: 25px;} .hero {gap: 25px; padding-block: 52px 75px;} h1 {font-size: 40px;} .hero-description {font-size: 14px;} .feature-card {padding: 18px;} .feature-card h3 {font-size: 14px;} .feature-card p {font-size: 11px;} .feature-art {height: 76px;} .privacy-card {gap: 35px; padding: 35px;} .connection-flow {gap: 18px;} }
+@media (max-width: 760px) {.container {width: calc(100% - 40px);} .site-header {height: 78px; justify-content: space-between; gap: 10px;} .brand {font-size: 18px; gap: 8px;} .brand-mark {width: 25px;} .navigation {display: none; position: absolute; z-index: 10; top: 70px; left: 20px; right: 20px; padding: 18px; background: #17181b; border: 1px solid #34353b; border-radius: 10px; justify-content: space-around; gap: 15px;} .navigation.is-open {display: flex;} .menu-toggle {display: inline-flex;} .download-button.compact {font-size: 11px; padding-inline: 10px !important; height: 34px;} .download-button.compact svg {display: none;} .hero {grid-template-columns: 1fr; gap: 35px; padding-block: 36px 57px;} h1 {font-size: clamp(35px, 7.8vw, 52px); letter-spacing: -1.5px;} .hero-description {font-size: 15px; margin-block: 20px 24px;} .eyebrow {font-size: 11px;} .hero-preview {width: 100%; max-width: 570px; margin: 0 auto;} .features {padding-bottom: 48px;} h2 {font-size: 24px;} .section-heading {margin-bottom: 24px;} .feature-grid {grid-template-columns: 1fr; gap: 14px;} .feature-card {padding: 23px;} .feature-art {height: 105px; max-width: 360px; margin-bottom: 15px;} .feature-card h3 {font-size: 16px;} .feature-card p {font-size: 13px;} .privacy-card {grid-template-columns: 1fr; padding: 28px; gap: 32px;} .privacy-copy h2 {font-size: 29px;} .privacy-section {padding-bottom: 40px;} .privacy-details {max-width: 460px; width: 100%;} .connection-flow {justify-content: flex-start; margin-bottom: 22px;} .privacy-details li {font-size: 11px; padding-inline: 12px; gap: 8px;} .download-section {padding-block: 20px 50px;} .download-section h2 {font-size: 24px;} .download-details {font-size: 10px; gap: 10px 14px;} .site-footer {flex-wrap: wrap; gap: 16px; padding-block: 24px;} .site-footer > p {margin-left: auto; font-size: 10px;} .site-footer nav {width: 100%; margin-left: 0; gap: 24px; padding-top: 3px;} .information-dialog {padding: 25px; max-height: 85dvh;}}
+@media (prefers-reduced-motion: reduce) {html {scroll-behavior: auto;} *, *::before, *::after {transition-duration: 0s !important; animation-duration: 0s !important;} .download-button:hover {transform: none;}}
+@media (max-width: 1020px) {.privacy-card {grid-template-columns: 1fr;} .privacy-card > h2 {grid-column: 1;} .connection-flow {border-left: 0; border-top: 1px solid #303138; padding: 30px 0 0; min-height: 0; justify-content: flex-start;} .feature-card h3 {font-size: 17px;} .feature-card p {font-size: 13px;}}
+@media (max-width: 760px) {.feature-card + .feature-card {border-left: 0; border-top: 1px solid #292a30; padding-top: 24px;} .feature-card {padding-inline: 0;} .features {padding-top: 40px;} .feature-art {max-width: 360px;} .privacy-card > h2 {font-size: 25px;} .connection-flow {gap: 10px;} .cli-sources > div {padding: 10px 8px;} .connection-flow .cli-sources {font-size: 10px;} .connection-flow .connection-destination {font-size: 11px; padding: 12px 8px;} .connection-flow .connection-destination > svg {width: 20px;}}
+@media (max-width: 480px) {.connection-flow {flex-direction: column; align-items: flex-start; gap: 16px;} .connection-flow .cli-sources {width: 100%;} .connection-arrow {transform: rotate(90deg); margin-left: 30px;} .connection-flow .connection-destination {padding-inline: 18px;} .hero-actions {gap: 4px;}}

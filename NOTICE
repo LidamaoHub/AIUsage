@@ -1,0 +1,15 @@
+AIUsage / 额度观察
+Copyright (c) 2026 LidamaoHub
+
+Original project code is licensed under GNU Affero General Public License,
+version 3 only (SPDX-License-Identifier: AGPL-3.0-only).
+See LICENSE for the complete, unmodified license text.
+
+Source code, build scripts, and version history:
+https://github.com/LidamaoHub/AIUsage
+
+This software is provided without warranty, to the extent permitted by law.
+Third-party components retain their respective copyright and license notices.
+Native-app references are listed in docs/THIRD_PARTY.txt; website dependencies
+and adapted components are documented in website/THIRD_PARTY_NOTICES.md and
+website/public/THIRD_PARTY_NOTICES.txt.

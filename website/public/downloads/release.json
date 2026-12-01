@@ -1,0 +1,13 @@
+{
+  "version": "0.3.1",
+  "filename": "quota-observer-0.3.1-macos-arm64.zip",
+  "bytes": 473518,
+  "sha256": "beb72554bd03cd9d32369df99499af294d496a29962f228f6072bb5a0c26d782",
+  "architecture": "arm64",
+  "minimumMacOS": "14.5",
+  "releaseDate": "2026-12-01",
+  "channel": "preview",
+  "notarized": false,
+  "license": "AGPL-3.0-only",
+  "sourceURL": "https://github.com/LidamaoHub/AIUsage/tree/v0.3.1"
+}
